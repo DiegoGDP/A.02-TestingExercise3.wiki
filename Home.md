@@ -29,4 +29,4 @@ Certificate not conceded!<br/>
 Certificate not conceded!<br/>
 Certificate conceded with a level of 3!<br/>
 Certificate conceded with a level of 3!<br/><br/>
-This results indicate if the certificate would be conceded, if the level is equal or greater than 3, or if not. Now, we can see how there are only two outputs, as the two tests of the first type throw different exceptions that impede the normal execution of the program. Those results where the certificate is given correspond to the test referring the test of the fifth and sixth intervals and the test with values equal to 100.
+These results indicate if the certificate would be conceded, if the level is equal or greater than 3, or if not. Now, we can see how there are only two outputs, as the two tests of the first type throw different exceptions that impede the normal execution of the program. Those results where the certificate is given correspond to the test referring the test of the fifth and sixth intervals and the test with values equal to 100.
