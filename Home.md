@@ -1,4 +1,4 @@
-Welcome to the A.02-TestingExercise3 wiki! In this wiki it will be explained how we did the testing phase for the exercise 3, whose code can be found either in the second theoretical exercise delivery or in this repository itself.
+Welcome to the A.02-TestingExercise3 wiki! Developed by Ángel Domenech Sánchez and Diego Guerrero del Pozo. In this wiki it will be explained how we did the testing phase for the exercise 3, whose code can be found either in the second theoretical exercise delivery or in this repository itself.
 
 # Testing
 
@@ -8,5 +8,15 @@ For this purpose, it was necessary to develop some JUnit test cases, which can b
 * Those on which we expect a certificate level value to be returned. The process is quite similar, but now we use values knowing that a given certificate level is going to be returned. If so, we compare it with the expected output and if it is true, the assert call makes the test pass.<br/>
 ![IntervalTest](https://user-images.githubusercontent.com/91602510/147012884-8d09f9a5-b902-4160-bb96-380df28eb2ba.png)
 
+Overall, we have two tests of the first type, and seven of the second (One per each interval and one extra for the boundary value 100). The test only needs to be executed so we can see the results in the following section.
+
 
 # Report
+
+Thanks to the Jacoco and Surefire plugins, reports are automatically generated, so we can know what happened during the tests. First, we get a .txt file, whose content is as it follows:<br/>
+-------------------------------------------------------------------------------<br/>
+Test set: test.Test<br/>
+-------------------------------------------------------------------------------<br/>
+Tests run: 9, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.37 sec<br/><br/>
+
+We can observ how the nine aforemenetioned test are executed, and all of them passed. Also we can see how much time it took overall.
