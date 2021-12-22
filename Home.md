@@ -8,7 +8,12 @@ For this purpose, it was necessary to develop some JUnit test cases, which can b
 * Those on which we expect a certificate level value to be returned. The process is quite similar, but now we use values knowing that a given certificate level is going to be returned. If so, we compare it with the expected output and if it is true, the assert call makes the test pass.<br/><br/>
 ![IntervalTest](https://user-images.githubusercontent.com/91602510/147012884-8d09f9a5-b902-4160-bb96-380df28eb2ba.png)<br/><br/>
 
-Overall, we have two tests of the first type, and seven of the second (One per each interval and one extra for the boundary value 100). The test only needs to be executed so we can see the results in the following section.
+Overall, we have two tests of the first type, and seven of the second (One per each interval and one extra for the boundary value 100). The test only needs to be executed so we can see the results in the following section.<br/>
+
+Checking the percentage of coverage is also quite necessary, so we can easily check it now as well:<br/><br/>
+![Coverage](https://user-images.githubusercontent.com/91602510/147167581-c7a9cbe1-a705-420e-90f0-7075fbd4c77d.png)<br/><br/>
+
+We can observe how even though we got over a 91% of coverage, some part of the code is still untested. This is because some exceptions are not being thrown, because this only happens in the first if; this could be easily solved with new tests that do not throw a exception in the first if, but in the following ones.
 
 
 # Report
