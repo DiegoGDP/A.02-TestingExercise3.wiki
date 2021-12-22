@@ -21,7 +21,7 @@ Tests run: 9, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.37 sec<br/><br
 
 We can observ how the nine aforemenetioned test are executed, and all of them passed. Also we can see how much time it took overall. But we also get a .xml file, whose content is the following:<br/><br/>
 ![XMLReport](https://user-images.githubusercontent.com/91602510/147013570-03d077b2-cf3d-4856-b3f6-c45b5375e692.png)<br/><br/>
-Again, we can see how all tests passed, as well as the time each of them took individually. Finally, we can also observ the output in the terminal:<br/>
+Again, we can see how all tests passed, as well as the time each of them took individually. Finally, we can also observ the output in the terminal:<br/><br/>
 Certificate not conceded!<br/>
 Certificate conceded with a level of 3!<br/>
 Certificate not conceded!<br/>
